@@ -1,0 +1,8 @@
+{
+  "name": "HeavyKart Store",
+  "description": "Shop More, Pay Less! Premium sarees, fashion, electronics, and lifestyle products with instant WhatsApp ordering and Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
